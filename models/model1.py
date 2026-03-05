@@ -41,7 +41,7 @@ EPOCHS     = 15
 # ============================================================
 ORIGINAL_PATH = "/home/labadmin/Rahilafiroz/Aysha/iris/IrisImage"
 MASK_PATH     = "/home/labadmin/Rahilafiroz/Aysha/iris/P1_Mask/P1_mask"
-MODEL_OUT     = "/home/labadmin/Rahilafiroz/Aysha/iris/iris_unet_model.h5"
+MODEL_OUT     = "/home/labadmin/Rahilafiroz/Aysha/iris/iris_unet_model1.h5"
 
 # ============================================================
 # DATASET STRUCTURE CHECK

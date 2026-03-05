@@ -13,7 +13,7 @@ def preprocess_image(img):
     img = cv2.cvtColor(img, cv2.COLOR_GRAY2BGR)
     return img / 255.0
 
-def load_data():
+def load_data(max_samples=None):
     X, y = [], []
     folders = sorted(os.listdir(ORIGINAL_PATH), key=lambda x: int(x))
 
