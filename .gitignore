@@ -8,3 +8,6 @@ sam/sam_vit_b_01ec64.pth
 Figure_1.png
 output_classical_daugman.png
 results
+IrisImage
+P1_Mask
+normalization
